@@ -1,0 +1,19 @@
+# "apk-parts" tarmog'idagi bo'laklardan APK'ni yig'adi, SHA-256 ni tekshiradi va relizga qo'yadi
+name: reliz
+on:
+  push:
+    branches: [apk-parts]
+permissions:
+  contents: write
+jobs:
+  reliz:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat parts/apk.* > LastRaptor-Android.apk
+          sha256sum -c LastRaptor-Android.apk.sha256
+          V=$(cat VERSION)
+          gh release create "v$V" LastRaptor-Android.apk LastRaptor-Android.apk.sha256 --target main --title "Last Raptor $V (Android)" --notes-file NOTES.md
+        env:
+          GH_TOKEN: ${{ github.token }}
