@@ -1,4 +1,4 @@
-# Last Raptor (Android)
+# Last Raptor: Drone Heroes (Android)
 
 FPV dron o‘yini, bepul sinov versiyasi. Yuklab olish: https://quvonchbek99.github.io/last-raptor/
 
