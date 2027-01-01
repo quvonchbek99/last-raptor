@@ -1,11 +1,14 @@
-1.0.1 yangilanishi:
+O‘yinning yangi nomi: **Last Raptor: Drone Heroes**.
 
-- uchish maktabi va missiyalarda mashinalar start maydoniga yaqin kelmaydi;
-- mashina modeli yangi (UAZ-469);
-- hikoyada harbiy narsalar yo‘q: chodirlar oq yordam chodirlari, askar va harbiy texnika olib tashlandi;
-- missiya nuqtalari bino ichiga tushib qolmaydi, daryo va yo‘llar tuzatildi;
-- ⓘ tugmasi to‘g‘rilandi.
+1.2.0 yangilanishi:
 
-O‘rnatish: `LastRaptor-Android.apk` faylini telefonda oching. 1.0.0 ustiga o‘rnatilsa, natijalaringiz saqlanadi. Android 7 yoki yangisi, internetsiz ishlaydi.
+- xaritalarda halqa va yo‘l chiziqlari bor qiziqarli missiyalar;
+- triklar maktabi: 12 ta trik sekin harakatda ko‘rsatiladi;
+- yangi trassalarda va dron arenasida kompyuter uchuvchilari bilan bahs;
+- o‘z droningizni qismlardan yig‘ish, sozlamalarni Betaflight’dan olib o‘tish;
+- havo taksisi, yangi yil sovg‘alari va Falastin bolalariga yordam missiyasi;
+- barcha matnlar 40 tilda, ovozlar o‘zbek, rus va ingliz tillarida.
 
-Emulyatorda sinalgan, haqiqiy telefonlarda tezligi har xil bo‘lishi mumkin. 3D modellar mualliflari: https://quvonchbek99.github.io/last-raptor/ sahifasining pastida va o‘yindagi ⓘ tugmasida.
+O‘rnatish: `LastRaptor-Android.apk` faylini telefonda oching. Eski versiya ustiga o‘rnatilsa, natijalaringiz saqlanadi. Android 7 yoki yangisi, internetsiz ishlaydi.
+
+Boshqa odamlar bilan onlayn poyga hali ishlamaydi. O‘yin emulyatorda sinalgan, haqiqiy telefonlarda tezligi har xil bo‘lishi mumkin. 3D modellar mualliflari: https://quvonchbek99.github.io/last-raptor/ sahifasining pastida va o‘yindagi ⓘ tugmasida.
